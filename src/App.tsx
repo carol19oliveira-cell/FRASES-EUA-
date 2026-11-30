@@ -444,13 +444,13 @@ export default function App() {
                 <div className="pt-2 space-y-1">
                 <p className="text-slate-400 text-sm font-medium flex items-center justify-center gap-2">
                   <span>Regular Price</span>
-                  <span className="line-through text-red-400 font-bold text-base">$44.00</span>
+                  <span className="line-through text-red-400 font-bold text-base">$38.00</span>
                   <span>— Today Only:</span>
                 </p>
                 <div className="flex items-baseline justify-center gap-1.5 pt-1">
                   <span className="text-3xl md:text-4xl font-extrabold text-brand-orange">$</span>
                   <span className="text-6xl sm:text-7xl md:text-8xl font-black font-display text-transparent bg-clip-text bg-gradient-to-b from-white via-slate-100 to-slate-400 leading-none drop-shadow-md">
-                    22.00
+                    19.00
                   </span>
                   <span className="text-lg md:text-xl font-bold font-mono text-brand-orange tracking-wider ml-1">
                     USD
@@ -498,7 +498,7 @@ export default function App() {
                 {/* Simple shine effect */}
                 <div className="absolute top-0 -inset-full h-full w-1/2 z-5 block transform -skew-x-12 bg-gradient-to-r from-transparent via-white/10 to-transparent group-hover:animate-shine" />
                 
-                <span>GET MY BASS LICK LIBRARY — $22</span>
+                <span>GET MY BASS LICK LIBRARY — $19</span>
                 <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-1 shrink-0" />
               </a>
 
@@ -542,7 +542,7 @@ export default function App() {
       <CheckoutModal
         isOpen={isCheckoutOpen}
         onClose={() => setIsCheckoutOpen(false)}
-        price={22.0}
+        price={19.0}
       />
     </div>
   );
