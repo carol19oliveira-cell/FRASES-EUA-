@@ -112,15 +112,15 @@ function BlackFridayRibbon({ className = "" }: { className?: string }) {
                 key={`${loopIdx}-${i}`}
                 className="inline-flex items-center gap-3 px-4 font-display font-black text-xs sm:text-sm uppercase tracking-[0.2em]"
               >
-                <span className="text-yellow-400">BLACK FRIDAY</span>
-                <span className="text-red-500">•</span>
-                <span className="text-white">LAST DAY</span>
-                <span className="text-red-500">•</span>
                 <span className="text-yellow-400">50% OFF</span>
                 <span className="text-red-500">•</span>
-                <span className="text-white">LAST DAY</span>
+                <span className="text-white">FINAL HOURS</span>
                 <span className="text-red-500">•</span>
-                <span className="text-yellow-400">BLACK FRIDAY</span>
+                <span className="text-yellow-400">DISCOUNT EXTENDED</span>
+                <span className="text-red-500">•</span>
+                <span className="text-white">50% OFF</span>
+                <span className="text-red-500">•</span>
+                <span className="text-yellow-400">FINAL HOURS</span>
                 <span className="text-red-500 ml-2">•</span>
               </span>
             ))}
@@ -189,17 +189,17 @@ export default function App() {
 
       {/* Header Announcement Badge */}
       <div className="w-full bg-gradient-to-r from-[#090d20] via-[#2b1407] to-[#090d20] border-b border-brand-orange/40 py-2.5 px-2 sm:px-4 text-center relative z-50">
-        <p className="text-[9.5px] sm:text-xs md:text-sm font-display font-extrabold tracking-[0.03em] sm:tracking-[0.14em] uppercase text-white flex items-center justify-center gap-1 sm:gap-2.5 whitespace-nowrap">
+        <p className="text-[10px] sm:text-xs md:text-sm font-display font-extrabold tracking-[0.05em] sm:tracking-[0.14em] uppercase text-white flex items-center justify-center gap-1.5 sm:gap-2.5 whitespace-nowrap">
           <TickingClockIcon className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-brand-orange flex-shrink-0" />
           <span aria-hidden="true">🚨</span>
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-amber-100 to-brand-amber">
-            LAST DAY OF BLACK FRIDAY — ENDS TONIGHT!
+            DISCOUNT EXTENDED — FINAL HOURS!
           </span>
           <TickingClockIcon className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-brand-orange flex-shrink-0" />
         </p>
       </div>
 
-      {/* Black Friday Scrolling Ribbon below urgency bar */}
+      {/* Extended Offer Scrolling Ribbon below urgency bar */}
       <BlackFridayRibbon className="relative z-40 border-t-0" />
 
       <main className="w-full space-y-24 py-12 md:py-20">
@@ -243,7 +243,7 @@ export default function App() {
               An exclusive library of <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-orange to-brand-amber font-extrabold">HIGH-IMPACT</span> bass licks, fills, and runs designed for you to practice, adapt, and craft basslines that command attention.
             </p>
             
-            <div className="flex justify-center items-center">
+            <div className="flex flex-col items-center gap-3">
               <button 
                 onClick={handleScrollToOffer}
                 className="px-6 sm:px-8 py-4 rounded-xl bg-gradient-to-r from-brand-orange to-brand-amber font-extrabold text-white text-xs sm:text-sm tracking-wide uppercase hover:opacity-90 transition-all cursor-pointer flex items-center justify-center gap-2 shadow-lg shadow-brand-orange/25 group"
@@ -251,6 +251,9 @@ export default function App() {
                 <span>GET MY BASS LICK LIBRARY</span>
                 <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1 shrink-0" />
               </button>
+              <p className="inline-flex items-center justify-center px-3.5 sm:px-4 py-1.5 rounded-full bg-brand-orange/10 border border-brand-orange/30 text-brand-amber font-mono text-[10px] sm:text-xs font-extrabold uppercase tracking-wider text-center max-w-full">
+                ⏳ 50% OFF — ONLY A FEW HOURS LEFT!
+              </p>
             </div>
           </div>
         </section>
@@ -422,7 +425,7 @@ export default function App() {
 
         {/* ================= CTA BUY SECTION ================= */}
         <section id="cta-section" className="py-12 relative z-10 w-full">
-          {/* Full-bleed Scrolling Black Friday Ribbon above card */}
+          {/* Full-bleed Scrolling Promotional Ribbon above card */}
           <BlackFridayRibbon className="py-3 mb-10" />
 
           <div className="max-w-xl mx-auto px-6 text-center relative">
@@ -430,12 +433,12 @@ export default function App() {
 
             {/* Golden Badge Border styling */}
             <div className="relative rounded-2xl bg-gradient-to-b from-[#121634]/90 to-brand-card/90 border border-brand-orange/30 shadow-2xl">
-            <div className="p-7 sm:p-8 md:p-12 space-y-8">
-              <div className="flex flex-nowrap items-center justify-center gap-2 sm:gap-3.5">
-                <span className="px-2.5 sm:px-4 py-1.5 rounded-full bg-brand-orange text-white font-mono text-[10px] sm:text-xs font-bold uppercase tracking-normal sm:tracking-wider whitespace-nowrap shadow-md shadow-brand-orange/20">
-                  LAST DAY — BLACK FRIDAY
+            <div className="p-6 sm:p-8 md:p-12 space-y-8">
+              <div className="flex flex-nowrap items-center justify-center gap-1.5 sm:gap-3.5 max-w-full">
+                <span className="px-2 min-[375px]:px-2.5 sm:px-4 py-1.5 rounded-full bg-brand-orange text-white font-mono text-[9px] min-[375px]:text-[10px] sm:text-xs font-bold uppercase tracking-normal sm:tracking-wider whitespace-nowrap shadow-md shadow-brand-orange/20">
+                  FINAL HOURS — EXTENDED OFFER
                 </span>
-                <span className="px-2.5 sm:px-3.5 py-1.5 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 font-mono text-[10px] sm:text-xs font-extrabold uppercase tracking-normal sm:tracking-wider whitespace-nowrap">
+                <span className="px-2 min-[375px]:px-2.5 sm:px-3.5 py-1.5 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 font-mono text-[9px] min-[375px]:text-[10px] sm:text-xs font-extrabold uppercase tracking-normal sm:tracking-wider whitespace-nowrap">
                   50% OFF
                 </span>
               </div>
@@ -445,14 +448,14 @@ export default function App() {
                   Unlock Your Bass Lick Library!
                 </h3>
                 <p className="text-sm sm:text-base font-mono uppercase tracking-[0.18em] text-brand-amber font-bold pt-1">
-                  FINAL HOURS!
+                  DISCOUNT EXTENDED!
                 </p>
 
                 <div className="pt-3 space-y-3">
                 <p className="text-slate-400 text-sm font-medium flex flex-wrap items-center justify-center gap-x-2 gap-y-1">
-                  <span>Regular Price</span>
+                  <span>Regular Price:</span>
                   <span className="line-through text-red-400 font-bold text-base">$38.00</span>
-                  <span>— Today Only:</span>
+                  <span>— Now Only:</span>
                 </p>
                 <div className="flex items-baseline justify-center gap-2 pt-1">
                   <span className="text-3xl md:text-4xl font-extrabold text-brand-orange">$</span>
@@ -510,8 +513,8 @@ export default function App() {
               </a>
 
               <div className="flex items-center justify-center">
-                <p className="w-full py-2.5 px-4 rounded-xl bg-brand-orange/10 border border-brand-orange/35 text-brand-amber font-mono text-xs sm:text-sm font-extrabold uppercase tracking-wider shadow-inner">
-                  ⏳ BLACK FRIDAY PRICE ENDS TONIGHT!
+                <p className="w-full py-2.5 px-3 sm:px-4 rounded-xl bg-brand-orange/10 border border-brand-orange/35 text-brand-amber font-mono text-[11px] sm:text-sm font-extrabold uppercase tracking-wider shadow-inner">
+                  ⏳ FINAL HOURS TO GET 50% OFF!
                 </p>
               </div>
 
