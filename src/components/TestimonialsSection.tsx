@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "motion/react";
-import { ChevronLeft, ChevronRight, X, ArrowDown } from "lucide-react";
+import { ChevronLeft, ChevronRight, X, ArrowRight } from "lucide-react";
 
 export interface TestimonialPrint {
   id: string;
@@ -553,14 +553,14 @@ export default function TestimonialsSection({ prints = DEFAULT_PRINTS }: Testimo
               <div className="h-[1px] flex-1 max-w-[80px] bg-gradient-to-r from-transparent via-brand-orange/40 to-transparent" />
             </div>
             <p className="text-lg sm:text-xl md:text-2xl font-display font-extrabold uppercase italic tracking-tight text-white drop-shadow-[0_2px_12px_rgba(249,115,22,0.25)]">
-              Now it's your turn
+              NOW IT'S YOUR TURN!
             </p>
             <a
               href="#cta-section"
-              className="inline-flex items-center gap-1.5 text-xs md:text-sm font-mono uppercase tracking-wider text-brand-orange hover:text-brand-amber transition-colors group cursor-pointer"
+              className="inline-flex items-center justify-center gap-1.5 text-[11px] sm:text-xs md:text-sm font-mono font-bold uppercase tracking-wider text-yellow-400 hover:text-amber-300 transition-colors group cursor-pointer text-center px-2"
             >
-              <span>Claim Special Offer</span>
-              <ArrowDown className="w-3.5 h-3.5 group-hover:translate-y-1 transition-transform" />
+              <span>CLAIM YOUR SPECIAL CHRISTMAS DISCOUNT!</span>
+              <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 group-hover:translate-x-1 transition-transform shrink-0" />
             </a>
           </div>
         </div>

@@ -45,8 +45,8 @@
   scrollbar-width: none;
 }
 
-/* Seamless Black Friday scrolling banner */
-@keyframes blackfriday-marquee {
+/* Seamless promotional scrolling banner */
+@keyframes promo-marquee {
   0% {
     transform: translateX(0%);
   }
@@ -55,11 +55,27 @@
   }
 }
 
-.animate-blackfriday-marquee {
+.animate-promo-marquee {
   display: flex;
   width: max-content;
-  animation: blackfriday-marquee 85s linear infinite;
+  animation: promo-marquee 85s linear infinite;
   will-change: transform;
+}
+
+/* Subtle Christmas golden light twinkle */
+@keyframes christmas-twinkle {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(0.9);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.25);
+  }
+}
+
+.animate-christmas-twinkle {
+  animation: christmas-twinkle 3.2s ease-in-out infinite;
 }
 
 /* Ticking clock hands animation */
