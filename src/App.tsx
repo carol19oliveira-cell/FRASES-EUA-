@@ -472,7 +472,7 @@ export default function App() {
                   <div className="pt-1 space-y-3">
                     <p className="text-slate-400 text-sm font-medium flex flex-wrap items-center justify-center gap-x-2 gap-y-1">
                       <span>Regular Price:</span>
-                      <span className="line-through text-red-400 font-bold text-base">$44.00</span>
+                      <span className="line-through text-red-400 font-bold text-base">$40.00</span>
                     </p>
                     <p className="text-xs sm:text-sm font-mono uppercase tracking-[0.2em] text-yellow-300 font-bold">
                       Now Only:
@@ -480,7 +480,7 @@ export default function App() {
                     <div className="flex items-baseline justify-center gap-2 pt-1">
                       <span className="text-3xl md:text-4xl font-extrabold text-yellow-400">$</span>
                       <span className="text-6xl sm:text-7xl md:text-8xl font-black font-display text-transparent bg-clip-text bg-gradient-to-b from-white via-amber-50 to-amber-200 leading-none drop-shadow-[0_2px_18px_rgba(250,204,21,0.22)]">
-                        22.00
+                        20.00
                       </span>
                       <span className="text-lg md:text-xl font-bold font-mono text-yellow-400 tracking-wider ml-2 sm:ml-2.5">
                         USD
@@ -578,7 +578,7 @@ export default function App() {
       <CheckoutModal
         isOpen={isCheckoutOpen}
         onClose={() => setIsCheckoutOpen(false)}
-        price={22.0}
+        price={20.0}
       />
     </div>
   );
