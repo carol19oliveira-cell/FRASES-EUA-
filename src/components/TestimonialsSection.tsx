@@ -546,20 +546,23 @@ export default function TestimonialsSection({ prints = DEFAULT_PRINTS }: Testimo
       {/* Bottom Call to Action */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 flex flex-col">
         <div className="mt-3 md:mt-4 text-center">
-          <div className="inline-flex flex-col items-center gap-1.5 max-w-2xl mx-auto">
+          <div className="inline-flex flex-col items-center gap-2 max-w-3xl mx-auto px-2">
             <div className="flex items-center justify-center gap-3 w-full">
               <div className="h-[1px] flex-1 max-w-[80px] bg-gradient-to-r from-transparent via-brand-orange/40 to-transparent" />
               <div className="w-1.5 h-1.5 rounded-full bg-brand-orange animate-pulse" />
               <div className="h-[1px] flex-1 max-w-[80px] bg-gradient-to-r from-transparent via-brand-orange/40 to-transparent" />
             </div>
-            <p className="text-lg sm:text-xl md:text-2xl font-display font-extrabold uppercase italic tracking-tight text-white drop-shadow-[0_2px_12px_rgba(249,115,22,0.25)]">
-              NOW IT'S YOUR TURN!
+            <p className="text-xs sm:text-sm font-mono font-bold uppercase tracking-[0.2em] text-slate-300">
+              NOW IT&apos;S YOUR TURN!
+            </p>
+            <p className="text-xl sm:text-2xl md:text-3xl font-display font-black uppercase italic tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-white via-amber-100 to-yellow-300 leading-tight drop-shadow-[0_2px_14px_rgba(250,204,21,0.2)]">
+              MAKE 2027 THE YEAR YOU TAKE YOUR BASS PLAYING TO THE NEXT LEVEL!
             </p>
             <a
               href="#cta-section"
-              className="inline-flex items-center justify-center gap-1.5 text-[11px] sm:text-xs md:text-sm font-mono font-bold uppercase tracking-wider text-yellow-400 hover:text-amber-300 transition-colors group cursor-pointer text-center px-2"
+              className="mt-1 inline-flex items-center justify-center gap-1.5 text-[11px] sm:text-xs md:text-sm font-mono font-bold uppercase tracking-wider text-yellow-400 hover:text-amber-300 transition-colors group cursor-pointer text-center"
             >
-              <span>CLAIM YOUR SPECIAL CHRISTMAS DISCOUNT!</span>
+              <span>DON&apos;T MISS OUR YEAR-END SPECIAL OFFER!</span>
               <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 group-hover:translate-x-1 transition-transform shrink-0" />
             </a>
           </div>

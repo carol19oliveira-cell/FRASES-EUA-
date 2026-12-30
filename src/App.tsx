@@ -82,7 +82,7 @@ const benefitsData: BenefitCard[] = [
   }
 ];
 
-function ChristmasRibbon({ className = "" }: { className?: string }) {
+function YearEndRibbon({ className = "" }: { className?: string }) {
   return (
     <div className={`w-full bg-[#1a0507] border-y border-yellow-400/40 py-2.5 overflow-hidden select-none shadow-lg shadow-black/50 ${className}`}>
       <div className="animate-promo-marquee">
@@ -93,17 +93,14 @@ function ChristmasRibbon({ className = "" }: { className?: string }) {
                 key={`${loopIdx}-${i}`}
                 className="inline-flex items-center gap-3 px-4 font-display font-black text-xs sm:text-sm uppercase tracking-[0.18em] whitespace-nowrap"
               >
-                <span aria-hidden="true">🎄</span>
-                <span className="text-white">CHRISTMAS SPECIAL</span>
+                <span className="text-red-400">LAST DAY</span>
                 <span className="text-yellow-400">•</span>
                 <span className="text-yellow-400">50% OFF</span>
                 <span className="text-red-400">•</span>
-                <span className="text-white">LIMITED TIME ONLY</span>
-                <span className="text-red-400">•</span>
-                <span className="text-white">CHRISTMAS SPECIAL</span>
+                <span className="text-white">YEAR-END SPECIAL</span>
                 <span className="text-yellow-400">•</span>
-                <span className="text-yellow-400">50% OFF</span>
-                <span className="text-red-400 ml-2">•</span>
+                <span className="text-amber-200">START 2027 PLAYING AT A WHOLE NEW LEVEL</span>
+                <span className="text-yellow-400 ml-2">•</span>
               </span>
             ))}
           </div>
@@ -170,16 +167,15 @@ export default function App() {
       <div className="absolute bottom-[20%] left-[-15%] w-[600px] h-[600px] ambient-glow-orange pointer-events-none opacity-30" />
 
       {/* Header Announcement Badge */}
-      <div className="w-full bg-gradient-to-r from-[#3a0709] via-[#6b0f13] to-[#3a0709] border-b border-yellow-400/45 py-2.5 px-2 sm:px-4 text-center relative z-50">
-        <p className="text-[11px] sm:text-xs md:text-sm font-display font-extrabold tracking-[0.08em] sm:tracking-[0.14em] uppercase text-white flex items-center justify-center gap-1.5 sm:gap-2 whitespace-nowrap">
-          <span aria-hidden="true">🎄</span>
-          <span>CHRISTMAS SPECIAL — SAVE</span>
-          <span className="text-yellow-300 font-black">50%!</span>
+      <div className="w-full bg-gradient-to-r from-[#3a0709] via-[#6b0f13] to-[#3a0709] border-b border-yellow-400/45 py-2.5 px-3 sm:px-4 text-center relative z-50">
+        <p className="text-[11px] sm:text-xs md:text-sm font-display font-extrabold tracking-[0.06em] sm:tracking-[0.14em] uppercase text-white flex flex-wrap items-center justify-center gap-x-1.5 gap-y-0.5 leading-snug">
+          <span aria-hidden="true">⏳</span>
+          <span>LAST DAY OF OUR YEAR-END SPECIAL OFFER!</span>
         </p>
       </div>
 
-      {/* Christmas Scrolling Ribbon below top bar */}
-      <ChristmasRibbon className="relative z-40 border-t-0" />
+      {/* Year-End Scrolling Ribbon below top bar */}
+      <YearEndRibbon className="relative z-40 border-t-0" />
 
       <main className="w-full space-y-24 py-12 md:py-20">
         
@@ -195,7 +191,7 @@ export default function App() {
             </h1>
           </div>
 
-          {/* Cover Artwork directly below headline with subtle Christmas golden lights around the frame */}
+          {/* Cover Artwork directly below headline with subtle golden year-end lights around the frame */}
           <div className="w-full max-w-sm md:max-w-md mx-auto aspect-square relative group">
             {/* Soft golden ambient glows on edges */}
             <div className="pointer-events-none absolute -top-5 -left-5 w-24 h-24 rounded-full bg-yellow-400/20 blur-2xl" />
@@ -204,20 +200,20 @@ export default function App() {
             <div className="pointer-events-none absolute -bottom-4 -right-5 w-28 h-28 rounded-full bg-yellow-300/20 blur-2xl" />
 
             {/* Subtle twinkling golden light dots around the artwork */}
-            <span aria-hidden="true" className="pointer-events-none absolute -top-3 left-6 w-1.5 h-1.5 rounded-full bg-yellow-300 shadow-[0_0_10px_rgba(253,224,71,0.95)] animate-christmas-twinkle" />
-            <span aria-hidden="true" className="pointer-events-none absolute -top-2 right-12 w-2 h-2 rounded-full bg-amber-200 shadow-[0_0_12px_rgba(251,191,36,0.9)] animate-christmas-twinkle [animation-delay:0.8s]" />
-            <span aria-hidden="true" className="pointer-events-none absolute top-10 -left-3.5 w-2 h-2 rounded-full bg-yellow-400 shadow-[0_0_12px_rgba(250,204,21,0.9)] animate-christmas-twinkle [animation-delay:1.5s]" />
-            <span aria-hidden="true" className="pointer-events-none absolute top-1/3 -right-3 w-1.5 h-1.5 rounded-full bg-yellow-200 shadow-[0_0_10px_rgba(254,240,138,0.95)] animate-christmas-twinkle [animation-delay:0.4s]" />
-            <span aria-hidden="true" className="pointer-events-none absolute bottom-14 -left-3 w-1.5 h-1.5 rounded-full bg-amber-300 shadow-[0_0_10px_rgba(252,211,77,0.9)] animate-christmas-twinkle [animation-delay:2.1s]" />
-            <span aria-hidden="true" className="pointer-events-none absolute bottom-10 -right-3.5 w-2 h-2 rounded-full bg-yellow-300 shadow-[0_0_12px_rgba(253,224,71,0.9)] animate-christmas-twinkle [animation-delay:1.1s]" />
-            <span aria-hidden="true" className="pointer-events-none absolute -bottom-3 left-14 w-2 h-2 rounded-full bg-amber-200 shadow-[0_0_12px_rgba(253,230,138,0.9)] animate-christmas-twinkle [animation-delay:1.8s]" />
-            <span aria-hidden="true" className="pointer-events-none absolute -bottom-2.5 right-10 w-1.5 h-1.5 rounded-full bg-yellow-400 shadow-[0_0_10px_rgba(250,204,21,0.95)] animate-christmas-twinkle [animation-delay:2.6s]" />
+            <span aria-hidden="true" className="pointer-events-none absolute -top-3 left-6 w-1.5 h-1.5 rounded-full bg-yellow-300 shadow-[0_0_10px_rgba(253,224,71,0.95)] animate-gold-twinkle" />
+            <span aria-hidden="true" className="pointer-events-none absolute -top-2 right-12 w-2 h-2 rounded-full bg-amber-200 shadow-[0_0_12px_rgba(251,191,36,0.9)] animate-gold-twinkle [animation-delay:0.8s]" />
+            <span aria-hidden="true" className="pointer-events-none absolute top-10 -left-3.5 w-2 h-2 rounded-full bg-yellow-400 shadow-[0_0_12px_rgba(250,204,21,0.9)] animate-gold-twinkle [animation-delay:1.5s]" />
+            <span aria-hidden="true" className="pointer-events-none absolute top-1/3 -right-3 w-1.5 h-1.5 rounded-full bg-yellow-200 shadow-[0_0_10px_rgba(254,240,138,0.95)] animate-gold-twinkle [animation-delay:0.4s]" />
+            <span aria-hidden="true" className="pointer-events-none absolute bottom-14 -left-3 w-1.5 h-1.5 rounded-full bg-amber-300 shadow-[0_0_10px_rgba(252,211,77,0.9)] animate-gold-twinkle [animation-delay:2.1s]" />
+            <span aria-hidden="true" className="pointer-events-none absolute bottom-10 -right-3.5 w-2 h-2 rounded-full bg-yellow-300 shadow-[0_0_12px_rgba(253,224,71,0.9)] animate-gold-twinkle [animation-delay:1.1s]" />
+            <span aria-hidden="true" className="pointer-events-none absolute -bottom-3 left-14 w-2 h-2 rounded-full bg-amber-200 shadow-[0_0_12px_rgba(253,230,138,0.9)] animate-gold-twinkle [animation-delay:1.8s]" />
+            <span aria-hidden="true" className="pointer-events-none absolute -bottom-2.5 right-10 w-1.5 h-1.5 rounded-full bg-yellow-400 shadow-[0_0_10px_rgba(250,204,21,0.95)] animate-gold-twinkle [animation-delay:2.6s]" />
 
             {/* Subtle golden corner sparkles */}
-            <svg aria-hidden="true" viewBox="0 0 24 24" className="pointer-events-none absolute -top-3.5 -right-3.5 w-6 h-6 text-yellow-300 drop-shadow-[0_0_8px_rgba(253,224,71,0.9)] animate-christmas-twinkle [animation-delay:0.6s] z-20" fill="currentColor">
+            <svg aria-hidden="true" viewBox="0 0 24 24" className="pointer-events-none absolute -top-3.5 -right-3.5 w-6 h-6 text-yellow-300 drop-shadow-[0_0_8px_rgba(253,224,71,0.9)] animate-gold-twinkle [animation-delay:0.6s] z-20" fill="currentColor">
               <path d="M12 2L14.2 9.8L22 12L14.2 14.2L12 22L9.8 14.2L2 12L9.8 9.8L12 2Z" />
             </svg>
-            <svg aria-hidden="true" viewBox="0 0 24 24" className="pointer-events-none absolute -bottom-3 -left-3 w-5 h-5 text-amber-300 drop-shadow-[0_0_8px_rgba(252,211,77,0.9)] animate-christmas-twinkle [animation-delay:1.7s] z-20" fill="currentColor">
+            <svg aria-hidden="true" viewBox="0 0 24 24" className="pointer-events-none absolute -bottom-3 -left-3 w-5 h-5 text-amber-300 drop-shadow-[0_0_8px_rgba(252,211,77,0.9)] animate-gold-twinkle [animation-delay:1.7s] z-20" fill="currentColor">
               <path d="M12 2L14.2 9.8L22 12L14.2 14.2L12 22L9.8 14.2L2 12L9.8 9.8L12 2Z" />
             </svg>
 
@@ -255,8 +251,8 @@ export default function App() {
                 <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1 shrink-0" />
               </button>
               <p className="inline-flex items-center justify-center gap-1.5 px-4 py-1.5 rounded-full bg-[#4f0b0e]/90 border border-yellow-400/50 text-yellow-300 font-mono text-[10px] sm:text-xs font-extrabold uppercase tracking-wider text-center max-w-full shadow-md shadow-black/40">
-                <span aria-hidden="true">🎁</span>
-                <span>CLAIM YOUR 50% CHRISTMAS DISCOUNT!</span>
+                <span aria-hidden="true">⏳</span>
+                <span>LAST DAY TO CLAIM YOUR 50% DISCOUNT!</span>
               </p>
             </div>
           </div>
@@ -429,38 +425,42 @@ export default function App() {
 
         {/* ================= CTA BUY SECTION ================= */}
         <section id="cta-section" className="py-12 relative z-10 w-full">
-          {/* Full-bleed Scrolling Christmas Ribbon above card */}
-          <ChristmasRibbon className="py-3 mb-10" />
+          {/* Full-bleed Scrolling Year-End Ribbon above card */}
+          <YearEndRibbon className="py-3 mb-10" />
 
           <div className="max-w-xl mx-auto px-6 text-center relative">
-            {/* Subtle golden & warm Christmas ambient glow behind card */}
+            {/* Subtle golden & warm year-end ambient glow behind card */}
             <div className="pointer-events-none absolute -inset-4 bg-gradient-to-r from-[#5a0d11]/30 via-yellow-400/15 to-[#5a0d11]/30 rounded-3xl blur-2xl -z-10" />
 
             {/* Subtle twinkling golden lights around the offer card */}
-            <span aria-hidden="true" className="pointer-events-none hidden sm:block absolute -top-3 left-10 w-2 h-2 rounded-full bg-yellow-300 shadow-[0_0_12px_rgba(253,224,71,0.95)] animate-christmas-twinkle z-20" />
-            <span aria-hidden="true" className="pointer-events-none hidden sm:block absolute top-16 left-2 w-1.5 h-1.5 rounded-full bg-amber-200 shadow-[0_0_10px_rgba(251,191,36,0.9)] animate-christmas-twinkle [animation-delay:1.2s] z-20" />
-            <span aria-hidden="true" className="pointer-events-none hidden sm:block absolute -top-2 right-12 w-2 h-2 rounded-full bg-amber-300 shadow-[0_0_12px_rgba(252,211,77,0.95)] animate-christmas-twinkle [animation-delay:0.7s] z-20" />
-            <span aria-hidden="true" className="pointer-events-none hidden sm:block absolute bottom-20 right-2 w-1.5 h-1.5 rounded-full bg-yellow-300 shadow-[0_0_10px_rgba(253,224,71,0.9)] animate-christmas-twinkle [animation-delay:1.9s] z-20" />
-            <span aria-hidden="true" className="pointer-events-none hidden sm:block absolute -bottom-2.5 left-16 w-2 h-2 rounded-full bg-yellow-200 shadow-[0_0_10px_rgba(254,240,138,0.9)] animate-christmas-twinkle [animation-delay:0.4s] z-20" />
-            <svg aria-hidden="true" viewBox="0 0 24 24" className="pointer-events-none absolute -top-3.5 right-3 sm:right-2 w-6 h-6 text-yellow-300 drop-shadow-[0_0_8px_rgba(253,224,71,0.9)] animate-christmas-twinkle [animation-delay:0.9s] z-20" fill="currentColor">
+            <span aria-hidden="true" className="pointer-events-none hidden sm:block absolute -top-3 left-10 w-2 h-2 rounded-full bg-yellow-300 shadow-[0_0_12px_rgba(253,224,71,0.95)] animate-gold-twinkle z-20" />
+            <span aria-hidden="true" className="pointer-events-none hidden sm:block absolute top-16 left-2 w-1.5 h-1.5 rounded-full bg-amber-200 shadow-[0_0_10px_rgba(251,191,36,0.9)] animate-gold-twinkle [animation-delay:1.2s] z-20" />
+            <span aria-hidden="true" className="pointer-events-none hidden sm:block absolute -top-2 right-12 w-2 h-2 rounded-full bg-amber-300 shadow-[0_0_12px_rgba(252,211,77,0.95)] animate-gold-twinkle [animation-delay:0.7s] z-20" />
+            <span aria-hidden="true" className="pointer-events-none hidden sm:block absolute bottom-20 right-2 w-1.5 h-1.5 rounded-full bg-yellow-300 shadow-[0_0_10px_rgba(253,224,71,0.9)] animate-gold-twinkle [animation-delay:1.9s] z-20" />
+            <span aria-hidden="true" className="pointer-events-none hidden sm:block absolute -bottom-2.5 left-16 w-2 h-2 rounded-full bg-yellow-200 shadow-[0_0_10px_rgba(254,240,138,0.9)] animate-gold-twinkle [animation-delay:0.4s] z-20" />
+            <svg aria-hidden="true" viewBox="0 0 24 24" className="pointer-events-none absolute -top-3.5 right-3 sm:right-2 w-6 h-6 text-yellow-300 drop-shadow-[0_0_8px_rgba(253,224,71,0.9)] animate-gold-twinkle [animation-delay:0.9s] z-20" fill="currentColor">
               <path d="M12 2L14.2 9.8L22 12L14.2 14.2L12 22L9.8 14.2L2 12L9.8 9.8L12 2Z" />
             </svg>
-            <svg aria-hidden="true" viewBox="0 0 24 24" className="pointer-events-none absolute -bottom-3 left-3 sm:left-2 w-5 h-5 text-amber-300 drop-shadow-[0_0_8px_rgba(252,211,77,0.9)] animate-christmas-twinkle [animation-delay:1.6s] z-20" fill="currentColor">
+            <svg aria-hidden="true" viewBox="0 0 24 24" className="pointer-events-none absolute -bottom-3 left-3 sm:left-2 w-5 h-5 text-amber-300 drop-shadow-[0_0_8px_rgba(252,211,77,0.9)] animate-gold-twinkle [animation-delay:1.6s] z-20" fill="currentColor">
               <path d="M12 2L14.2 9.8L22 12L14.2 14.2L12 22L9.8 14.2L2 12L9.8 9.8L12 2Z" />
             </svg>
 
-            {/* Christmas Gold-Bordered Offer Card */}
+            {/* Year-End Gold-Bordered Offer Card */}
             <div className="relative rounded-2xl bg-gradient-to-b from-[#160a12]/95 via-[#0d1020]/95 to-[#0b0d18]/95 border border-yellow-400/45 shadow-[0_0_50px_rgba(234,179,8,0.12)] overflow-hidden">
               <div className="h-1 w-full bg-gradient-to-r from-[#5a0d11] via-yellow-400 to-[#5a0d11]" />
               <div className="p-6 sm:p-8 md:p-12 space-y-7">
                 <div className="flex flex-col items-center gap-4">
                   <span className="inline-flex items-center gap-1.5 px-4 sm:px-5 py-1.5 rounded-full bg-gradient-to-r from-[#4b090c] via-[#6e0f14] to-[#4b090c] border border-yellow-400/60 text-white font-mono text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.16em] shadow-md shadow-black/50 whitespace-nowrap">
-                    <span aria-hidden="true">🎄</span>
-                    <span>CHRISTMAS SPECIAL</span>
+                    <span aria-hidden="true">⏳</span>
+                    <span>YEAR-END SPECIAL</span>
                   </span>
 
                   <p className="text-sm sm:text-base text-slate-200 font-medium leading-relaxed max-w-md mx-auto">
-                    Start 2027 with an arsenal of new bass licks at your fingertips and take your bass playing to the next level.
+                    Start 2027 with an arsenal of new bass licks at your fingertips, more creativity, and more freedom to take your bass lines to the next level.
+                  </p>
+
+                  <p className="font-display font-black uppercase tracking-[0.12em] text-sm sm:text-base text-red-400 drop-shadow-[0_0_10px_rgba(248,113,113,0.3)]">
+                    LAST DAY OF THE SPECIAL OFFER!
                   </p>
 
                   <span className="inline-flex items-center px-4 py-1 rounded-full bg-[#5a0c10] border border-yellow-400/50 text-yellow-300 font-mono text-xs font-black uppercase tracking-[0.18em] shadow-inner">
@@ -534,7 +534,7 @@ export default function App() {
 
                   <div className="flex items-center justify-center">
                     <p className="w-full py-2.5 px-3 sm:px-4 rounded-xl bg-[#4f0b0e]/85 border border-yellow-400/45 text-yellow-300 font-mono text-[11px] sm:text-sm font-extrabold uppercase tracking-wider shadow-inner">
-                      🎁 50% OFF FOR A LIMITED TIME!
+                      ⏳ CLAIM YOUR DISCOUNT BEFORE THE SPECIAL OFFER ENDS!
                     </p>
                   </div>
 

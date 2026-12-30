@@ -62,8 +62,8 @@
   will-change: transform;
 }
 
-/* Subtle Christmas golden light twinkle */
-@keyframes christmas-twinkle {
+/* Subtle golden year-end light twinkle */
+@keyframes gold-twinkle {
   0%, 100% {
     opacity: 0.35;
     transform: scale(0.9);
@@ -74,8 +74,8 @@
   }
 }
 
-.animate-christmas-twinkle {
-  animation: christmas-twinkle 3.2s ease-in-out infinite;
+.animate-gold-twinkle {
+  animation: gold-twinkle 3.2s ease-in-out infinite;
 }
 
 /* Ticking clock hands animation */
