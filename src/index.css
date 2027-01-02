@@ -62,7 +62,7 @@
   will-change: transform;
 }
 
-/* Subtle golden year-end light twinkle */
+/* Subtle golden light twinkle */
 @keyframes gold-twinkle {
   0%, 100% {
     opacity: 0.35;

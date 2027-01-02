@@ -82,7 +82,7 @@ const benefitsData: BenefitCard[] = [
   }
 ];
 
-function YearEndRibbon({ className = "" }: { className?: string }) {
+function NewYearRibbon({ className = "" }: { className?: string }) {
   return (
     <div className={`w-full bg-[#1a0507] border-y border-yellow-400/40 py-2.5 overflow-hidden select-none shadow-lg shadow-black/50 ${className}`}>
       <div className="animate-promo-marquee">
@@ -93,12 +93,10 @@ function YearEndRibbon({ className = "" }: { className?: string }) {
                 key={`${loopIdx}-${i}`}
                 className="inline-flex items-center gap-3 px-4 font-display font-black text-xs sm:text-sm uppercase tracking-[0.18em] whitespace-nowrap"
               >
-                <span className="text-red-400">LAST DAY</span>
+                <span className="text-white">NEW YEAR SPECIAL</span>
                 <span className="text-yellow-400">•</span>
                 <span className="text-yellow-400">50% OFF</span>
                 <span className="text-red-400">•</span>
-                <span className="text-white">YEAR-END SPECIAL</span>
-                <span className="text-yellow-400">•</span>
                 <span className="text-amber-200">START 2027 PLAYING AT A WHOLE NEW LEVEL</span>
                 <span className="text-yellow-400 ml-2">•</span>
               </span>
@@ -169,13 +167,14 @@ export default function App() {
       {/* Header Announcement Badge */}
       <div className="w-full bg-gradient-to-r from-[#3a0709] via-[#6b0f13] to-[#3a0709] border-b border-yellow-400/45 py-2.5 px-3 sm:px-4 text-center relative z-50">
         <p className="text-[11px] sm:text-xs md:text-sm font-display font-extrabold tracking-[0.06em] sm:tracking-[0.14em] uppercase text-white flex flex-wrap items-center justify-center gap-x-1.5 gap-y-0.5 leading-snug">
-          <span aria-hidden="true">⏳</span>
-          <span>LAST DAY OF OUR YEAR-END SPECIAL OFFER!</span>
+          <span aria-hidden="true">🚀</span>
+          <span>NEW YEAR SPECIAL —</span>
+          <span className="text-yellow-300 font-black">50% OFF!</span>
         </p>
       </div>
 
-      {/* Year-End Scrolling Ribbon below top bar */}
-      <YearEndRibbon className="relative z-40 border-t-0" />
+      {/* New Year Scrolling Ribbon below top bar */}
+      <NewYearRibbon className="relative z-40 border-t-0" />
 
       <main className="w-full space-y-24 py-12 md:py-20">
         
@@ -191,7 +190,7 @@ export default function App() {
             </h1>
           </div>
 
-          {/* Cover Artwork directly below headline with subtle golden year-end lights around the frame */}
+          {/* Cover Artwork directly below headline with subtle golden lights around the frame */}
           <div className="w-full max-w-sm md:max-w-md mx-auto aspect-square relative group">
             {/* Soft golden ambient glows on edges */}
             <div className="pointer-events-none absolute -top-5 -left-5 w-24 h-24 rounded-full bg-yellow-400/20 blur-2xl" />
@@ -251,8 +250,8 @@ export default function App() {
                 <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1 shrink-0" />
               </button>
               <p className="inline-flex items-center justify-center gap-1.5 px-4 py-1.5 rounded-full bg-[#4f0b0e]/90 border border-yellow-400/50 text-yellow-300 font-mono text-[10px] sm:text-xs font-extrabold uppercase tracking-wider text-center max-w-full shadow-md shadow-black/40">
-                <span aria-hidden="true">⏳</span>
-                <span>LAST DAY TO CLAIM YOUR 50% DISCOUNT!</span>
+                <span aria-hidden="true">✨</span>
+                <span>CLAIM YOUR 50% NEW YEAR DISCOUNT!</span>
               </p>
             </div>
           </div>
@@ -425,11 +424,11 @@ export default function App() {
 
         {/* ================= CTA BUY SECTION ================= */}
         <section id="cta-section" className="py-12 relative z-10 w-full">
-          {/* Full-bleed Scrolling Year-End Ribbon above card */}
-          <YearEndRibbon className="py-3 mb-10" />
+          {/* Full-bleed Scrolling New Year Ribbon above card */}
+          <NewYearRibbon className="py-3 mb-10" />
 
           <div className="max-w-xl mx-auto px-6 text-center relative">
-            {/* Subtle golden & warm year-end ambient glow behind card */}
+            {/* Subtle golden & warm ambient glow behind card */}
             <div className="pointer-events-none absolute -inset-4 bg-gradient-to-r from-[#5a0d11]/30 via-yellow-400/15 to-[#5a0d11]/30 rounded-3xl blur-2xl -z-10" />
 
             {/* Subtle twinkling golden lights around the offer card */}
@@ -445,22 +444,22 @@ export default function App() {
               <path d="M12 2L14.2 9.8L22 12L14.2 14.2L12 22L9.8 14.2L2 12L9.8 9.8L12 2Z" />
             </svg>
 
-            {/* Year-End Gold-Bordered Offer Card */}
+            {/* New Year Gold-Bordered Offer Card */}
             <div className="relative rounded-2xl bg-gradient-to-b from-[#160a12]/95 via-[#0d1020]/95 to-[#0b0d18]/95 border border-yellow-400/45 shadow-[0_0_50px_rgba(234,179,8,0.12)] overflow-hidden">
               <div className="h-1 w-full bg-gradient-to-r from-[#5a0d11] via-yellow-400 to-[#5a0d11]" />
               <div className="p-6 sm:p-8 md:p-12 space-y-7">
                 <div className="flex flex-col items-center gap-4">
                   <span className="inline-flex items-center gap-1.5 px-4 sm:px-5 py-1.5 rounded-full bg-gradient-to-r from-[#4b090c] via-[#6e0f14] to-[#4b090c] border border-yellow-400/60 text-white font-mono text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.16em] shadow-md shadow-black/50 whitespace-nowrap">
-                    <span aria-hidden="true">⏳</span>
-                    <span>YEAR-END SPECIAL</span>
+                    <span aria-hidden="true">🚀</span>
+                    <span>2027 NEW YEAR SPECIAL</span>
                   </span>
 
                   <p className="text-sm sm:text-base text-slate-200 font-medium leading-relaxed max-w-md mx-auto">
                     Start 2027 with an arsenal of new bass licks at your fingertips, more creativity, and more freedom to take your bass lines to the next level.
                   </p>
 
-                  <p className="font-display font-black uppercase tracking-[0.12em] text-sm sm:text-base text-red-400 drop-shadow-[0_0_10px_rgba(248,113,113,0.3)]">
-                    LAST DAY OF THE SPECIAL OFFER!
+                  <p className="font-display font-black uppercase italic tracking-wide text-sm sm:text-base text-yellow-300 text-center leading-snug max-w-md mx-auto drop-shadow-[0_0_12px_rgba(253,224,71,0.3)]">
+                    START 2027 PLAYING AT A WHOLE NEW LEVEL!
                   </p>
 
                   <span className="inline-flex items-center px-4 py-1 rounded-full bg-[#5a0c10] border border-yellow-400/50 text-yellow-300 font-mono text-xs font-black uppercase tracking-[0.18em] shadow-inner">
@@ -534,7 +533,7 @@ export default function App() {
 
                   <div className="flex items-center justify-center">
                     <p className="w-full py-2.5 px-3 sm:px-4 rounded-xl bg-[#4f0b0e]/85 border border-yellow-400/45 text-yellow-300 font-mono text-[11px] sm:text-sm font-extrabold uppercase tracking-wider shadow-inner">
-                      ⏳ CLAIM YOUR DISCOUNT BEFORE THE SPECIAL OFFER ENDS!
+                      ✨ TAKE ADVANTAGE OF OUR NEW YEAR SPECIAL!
                     </p>
                   </div>
 
